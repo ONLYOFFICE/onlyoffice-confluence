@@ -1,5 +1,8 @@
 # Change Log
 
+## [Unreleased]
+- compatible with Confluence v10.2.13
+
 ## 7.6.0
 ## Changed
 - updated com.onlyoffice:docs-integration-sdk to v1.11.0, see [ONLYOFFICE/docs-integration-sdk-java v1.11.0](https://github.com/ONLYOFFICE/docs-integration-sdk-java/releases/tag/v1.11.0)
