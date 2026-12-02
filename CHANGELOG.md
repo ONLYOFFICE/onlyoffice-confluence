@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+## Added
+- compatible with Confluence v11.1.0
+
 ## 8.6.0
 ## Added
 - compatible with Confluence v11.*
